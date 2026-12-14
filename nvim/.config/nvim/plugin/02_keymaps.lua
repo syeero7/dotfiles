@@ -114,6 +114,7 @@ map("v", "J", ":move '>+1<CR>gv=gv", { desc = "Move Block Down" })
 map("v", "K", ":move '<-2<CR>gv=gv", { desc = "Move Block Up" })
 
 map("n", "<leader>qq", "<cmd>q<CR>", { desc = "Quit", silent = true })
+map("n", "<leader>qs", "<cmd>wq<CR>", { desc = "Save and Quit", silent = true })
 map("n", "<leader>qd", "<Cmd>lua MiniSessions.select('delete')<CR>", { desc = "Delete Sessions" })
 map("n", "<leader>ql", "<Cmd>lua MiniSessions.select('read')<CR>", { desc = "List Sessions" })
 map("n", "<leader>qr", "<cmd>lua MiniSessions.restart()<CR>", { desc = "Restart" })
