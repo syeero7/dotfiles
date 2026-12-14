@@ -8,7 +8,8 @@ set $right l
 
 set $term alacritty
 set $editor $term --class neovim -e nvim
-set $browser brave-origin
+set $primary-browser env MOZ_ENABLE_WAYLAND=1 mullvad-browser
+set $secondary-browser brave-origin --ozone-platform=wayland
 set $screenlock swaylock
 set $menu rofi -show drun
 
@@ -26,10 +27,11 @@ set $ws10 "10"
 # --- Assign Workspaces ---
 assign [app_id="Alacritty"]  number $ws1
 assign [app_id="neovim"]  number $ws2
-assign [app_id="brave-origin"] number $ws3
+assign [app_id="Mullvad Browser"] number $ws3
+assign [app_id="brave-origin"] number $ws4
 
 # wailsapp dev mode 
-assign [app_id=".*-dev-linux-amd64$"] number $ws4
+# assign [app_id=".*-dev-linux-amd64$"] number $ws4
 
 # swaymsg -t get_tree | grep -E '"app_id"|"class"'
 # assign [app_id=""] $ws number < >
@@ -81,7 +83,8 @@ bindsym $mod+q kill
 
 # applications
 bindsym $mod+Return exec $term
-bindsym $mod+b exec $browser
+bindsym $mod+b exec $primary-browser
+bindsym $mod+Alt+b exec $secondary-browser
 bindsym $mod+c exec $editor
 bindsym $mod+d exec $menu
 
@@ -173,10 +176,10 @@ input type:pointer {
 floating_modifier $mod normal
 
 # Follow newly opened windows
-# for_window [app_id=".*"] focus
+for_window [app_id=".*"] focus
 
 # follow newly opened windows except wailsapp dev
-for_window [app_id="^((?!-dev-linux-amd64$).)*$"] focus
+# for_window [app_id="^((?!-dev-linux-amd64$).)*$"] focus
 
 # Idle configuration
  exec swayidle -w \
