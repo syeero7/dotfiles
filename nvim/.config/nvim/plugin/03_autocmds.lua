@@ -31,3 +31,7 @@ end)
 Config.new_autocmd("FileType", { "man" }, function(event)
   vim.bo[event.buf].buflisted = false
 end)
+
+Config.new_autocmd({ "BufRead", "BufNewFile" }, { "*.tmpl", "*.gotmpl" }, function()
+  vim.opt_local.filetype = "gotmpl"
+end)
