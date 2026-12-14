@@ -1,5 +1,5 @@
 Config.new_autocmd("TextYankPost", nil, function()
-  vim.hl.on_yank()
+  vim.hl.hl_op({ higroup = 'Visual', timeout = 300 })
 end, "Highlight when yanking (copying) text")
 
 Config.new_autocmd("BufReadPost", nil, function(event)
