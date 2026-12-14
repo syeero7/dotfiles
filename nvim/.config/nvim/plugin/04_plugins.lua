@@ -23,7 +23,7 @@ now(function()
   require('mini.sessions').setup({
     autoread = false,
     autowrite = false,
-    directory = '~/.vim/sessions',
+    directory = '~/.cache/nvim/sessions',
     file = ''
   })
 end)
@@ -86,6 +86,14 @@ now_if_args(function()
   })
 end)
 
+now_if_args(function()
+  require('mini.misc').setup()
+  MiniMisc.setup_auto_root()
+  MiniMisc.setup_restore_cursor()
+  MiniMisc.setup_termbg_sync()
+end)
+
+later(function() require('mini.align').setup() end)
 later(function() require('mini.extra').setup() end)
 
 later(function()
@@ -96,7 +104,7 @@ later(function()
       F = ai.gen_spec.treesitter({ a = '@function.outer', i = '@function.inner' }),
     },
 
-    -- search_method = 'cover',
+    search_method = 'cover',
   })
 end)
 
@@ -134,6 +142,7 @@ later(function()
 end)
 
 later(function() require('mini.diff').setup() end)
+later(function() require('mini.git').setup() end)
 later(function()
   local hipatterns = require('mini.hipatterns')
   local hi_words = MiniExtra.gen_highlighter.words
@@ -275,7 +284,6 @@ now_if_args(function()
       },
     },
   })
-  Config.set_diagnostics_keymaps()
 end)
 
 later(function()
