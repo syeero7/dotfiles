@@ -2,9 +2,10 @@ if [ -f /etc/bashrc ]; then
   . /etc/bashrc
 fi
 
-HISTCONTROL=ignoredups
+HISTCONTROL=ignoreboth:erasedups
 HISTSIZE=1000
 HISTFILESIZE=1000
+export HISTIGNORE="history:exit:ls:lah:tah:cd:pwd:gs:ga:gaa:gd:gc:gl:gp:..:..."
 
 shopt -s histappend
 shopt -s checkwinsize
@@ -102,4 +103,5 @@ _bash_prompt() {
 
 _bash_prompt
 
+eval "$(fzf --bash)"
 eval "$(zoxide init bash)"
