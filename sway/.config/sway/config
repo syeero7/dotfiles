@@ -6,7 +6,7 @@ set $down j
 set $up k
 set $right l
 
-set $term alacritty
+set $term foot
 set $editor $term --class neovim -e nvim
 set $primary-browser env MOZ_ENABLE_WAYLAND=1 mullvad-browser
 set $secondary-browser brave-origin --ozone-platform=wayland
