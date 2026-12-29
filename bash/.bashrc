@@ -30,10 +30,10 @@ export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --ansi \
   --border=none \
   --color=bg+:#1a1b26 \
-  --color=bg:#1e2030 \
+  --color=bg:-1 \
   --color=border:#ad8ee6 \
   --color=fg:#c8d3f5 \
-  --color=gutter:#1e2030 \
+  --color=gutter:#1a1b26 \
   --color=header:#e0af68 \
   --color=hl+:#7aa2f7 \
   --color=hl:#7aa2f7 \
