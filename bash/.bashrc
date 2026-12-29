@@ -78,7 +78,6 @@ alias gp='_cmd_v git push'
 
 alias ..='_cmd_v cd ..;pwd'
 alias ...='_cmd_v cd ../..;pwd'
-alias ....='_cmd_v cd ../../..;pwd'
 
 alias trd='_cmd_v tree --dirsfirst'
 alias mkdir='mkdir -pv'
@@ -86,7 +85,7 @@ alias lah='_cmd_v ls -lah'
 alias tah='_cmd_v tree -lah'
 alias mkx='_cmd_v chmod -v +x'
 
-alias aw='_cmd_v alacritty msg create-window --working-directory $PWD'
+# alias aw='_cmd_v alacritty msg create-window --working-directory $PWD'
 alias zts='_cmd_v zig build test --summary all'
 
 _get_git_branch() {
