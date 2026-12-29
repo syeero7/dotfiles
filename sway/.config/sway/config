@@ -11,7 +11,7 @@ set $editor $term --class neovim -e nvim
 set $primary-browser env MOZ_ENABLE_WAYLAND=1 mullvad-browser
 set $secondary-browser brave-origin --ozone-platform=wayland
 set $screenlock swaylock
-set $menu rofi -show drun
+set $menu fuzzel
 
 set $ws1 "1"
 set $ws2 "2"
