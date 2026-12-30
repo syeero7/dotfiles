@@ -12,6 +12,7 @@ set $primary-browser env MOZ_ENABLE_WAYLAND=1 mullvad-browser
 set $secondary-browser brave-origin --ozone-platform=wayland
 set $screenlock swaylock
 set $menu fuzzel
+set $emoji-picker bemoji --type --private
 
 set $ws1 "1"
 set $ws2 "2"
@@ -87,6 +88,7 @@ bindsym $mod+b exec $primary-browser
 bindsym $mod+Alt+b exec $secondary-browser
 bindsym $mod+c exec $editor
 bindsym $mod+d exec $menu
+bindsym $mod+period exec $emoji-picker
 
 # move focus
 bindsym $mod+$left focus left
