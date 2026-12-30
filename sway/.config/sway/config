@@ -25,7 +25,7 @@ set $ws9 "9"
 set $ws10 "10"
 
 # --- Assign Workspaces ---
-assign [app_id="Alacritty"]  number $ws1
+assign [app_id="foot"]  number $ws1
 assign [app_id="neovim"]  number $ws2
 assign [app_id="Mullvad Browser"] number $ws3
 assign [app_id="brave-origin"] number $ws4
